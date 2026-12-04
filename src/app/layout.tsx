@@ -9,6 +9,7 @@ import DarkModeProvider from "@/context/DarkModeContext";
 import {Toaster} from 'sonner'
 import Provider from "@/context/SessionProvider";
 import DesktopCursorWrapper from "@/components/DesktopCursorWrapper";
+import { ChatWidget } from "@/components/chatbot/ChatWidget";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -52,6 +53,7 @@ export default function RootLayout({
         <NavBar/>
         {children}
         <ConditionalFooter/>
+        <ChatWidget />
           </Theme>
       </body>
       </DarkModeProvider>
