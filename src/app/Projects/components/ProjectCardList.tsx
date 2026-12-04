@@ -37,10 +37,10 @@ const ProjectCardList = () => {
         <button
           type="button"
           onClick={loadMoreProjects}
-          className={`flex items-center justify-center gap-1 px-2.5 py-1 text-[11px] sm:text-xs font-medium rounded bg-black text-white hover:bg-neutral-800 dark:bg-white dark:text-black dark:hover:bg-gray-200 transition-all duration-200 mt-6 cursor-pointer shadow-sm active:scale-95 ${bricolage_grotesque}`}
+          className={`flex items-center justify-center gap-1.5 px-4 py-2 text-xs sm:text-sm font-medium rounded-md bg-black text-white hover:bg-neutral-800 dark:bg-white dark:text-black dark:hover:bg-gray-200 transition-all duration-200 mt-8 cursor-pointer shadow-sm active:scale-95 ${bricolage_grotesque}`}
         >
           <span>Load More</span>
-          <ChevronDownIcon className='h-3 w-3 shrink-0 transition-transform duration-200' />
+          <ChevronDownIcon className='h-1.5 w-1.5 shrink-0 transition-transform duration-200' />
         </button>
       )}
     </div>
