@@ -34,4 +34,42 @@ const Skills = () => {
 
 export default Skills;
 
-const data: string[] = ["JavaScript", "TypeScript", "Next.js", "React", "Prisma", "MongoDB", "PostgreSQL", "Redux", "Tailwind CSS", "Node.js", "Express.js", "Git","VsCode"];
+const data: string[] = [
+  // Programming Languages
+  "C++",
+  "Python",
+  "JavaScript",
+  "TypeScript",
+  "SQL",
+
+  // Frontend Development
+  "React",
+  "HTML5",
+  "CSS3",
+  "Tailwind CSS",
+
+  // Backend Development
+  "Node.js",
+  "Express.js",
+  "FastAPI",
+  "REST APIs",
+
+  // Databases & Caching
+  "MongoDB",
+  "PostgreSQL",
+  "Prisma ORM",
+
+  // AI & Generative AI
+  "LLMs",
+  "Prompt Engineering",
+  "RAG",
+  "Embeddings",
+  "Qdrant",
+  "Groq API",
+
+  // Tools & Infrastructure
+  "Git",
+  "GitHub",
+  "Docker",
+  "Postman",
+];
